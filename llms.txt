@@ -1,0 +1,9 @@
+# /Da Maestros - Dental Surgery | Dr Sharif Patel/
+
+Canonical Origin: https://haseeb-demo.github.io/da-maestros-dental-surgery-dr-sharif-patel
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/da-maestros-dental-surgery-dr-sharif-patel/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/da-maestros-dental-surgery-dr-sharif-patel/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/da-maestros-dental-surgery-dr-sharif-patel/robots.txt): Crawler rules and permissions.
